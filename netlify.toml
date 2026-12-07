@@ -1,0 +1,6 @@
+# The repository currently has no framework, package manager, or build step:
+# it is deployed as plain static files straight from the repository root.
+# If a framework (e.g. Vite, Next.js) is added later, set `command` and
+# `publish` to match it.
+[build]
+  publish = "."
